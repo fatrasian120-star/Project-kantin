@@ -1,0 +1,36 @@
+# Taruh di .github/workflows/render.yml. Jalankan setelah unzip-project selesai.
+name: render-short
+on: workflow_dispatch
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        range: ["0-593", "594-1187", "1188-1781", "1782-2376"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i playwright && npx playwright install --with-deps chromium
+      - run: node render.mjs frames "${{ matrix.range }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ strategy.job_index }}
+          path: frames
+  finish:
+    needs: frames
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: frames
+          merge-multiple: true
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install numpy
+      - run: python3 audio.py && python3 mix.py voice.wav music.wav sfx.wav
+      - run: mkdir -p out && bash finish2.sh "Tugas Mengamati Antrean Kantin"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/*.mp4
