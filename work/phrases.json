@@ -1,0 +1,362 @@
+{
+ "duration": 79.24,
+ "frames30": 2377,
+ "source": "silence-align (cost 3.24)",
+ "segments": [
+  [
+   0.0,
+   0.606667
+  ],
+  [
+   0.979864,
+   5.00469
+  ],
+  [
+   5.47621,
+   6.93086
+  ],
+  [
+   7.33408,
+   9.1066
+  ],
+  [
+   9.43202,
+   10.8419
+  ],
+  [
+   11.1894,
+   13.3224
+  ],
+  [
+   13.9266,
+   14.7237
+  ],
+  [
+   15.2156,
+   17.0374
+  ],
+  [
+   17.3629,
+   18.7481
+  ],
+  [
+   19.2522,
+   19.665
+  ],
+  [
+   20.3473,
+   20.5041
+  ],
+  [
+   20.7787,
+   21.7246
+  ],
+  [
+   22.4046,
+   23.1073
+  ],
+  [
+   23.321,
+   24.2372
+  ],
+  [
+   24.7493,
+   27.277
+  ],
+  [
+   27.9309,
+   28.6487
+  ],
+  [
+   28.9891,
+   30.8857
+  ],
+  [
+   31.378,
+   31.5983
+  ],
+  [
+   31.7192,
+   32.7224
+  ],
+  [
+   32.9641,
+   36.3213
+  ],
+  [
+   36.879,
+   39.0217
+  ],
+  [
+   39.6298,
+   40.8045
+  ],
+  [
+   41.2735,
+   44.0643
+  ],
+  [
+   44.6937,
+   44.8699
+  ],
+  [
+   45.4131,
+   46.0879
+  ],
+  [
+   46.265,
+   46.9507
+  ],
+  [
+   47.71,
+   48.5663
+  ],
+  [
+   48.7517,
+   51.2073
+  ],
+  [
+   51.7133,
+   52.4453
+  ],
+  [
+   53.056,
+   56.4334
+  ],
+  [
+   57.228,
+   57.9439
+  ],
+  [
+   58.6914,
+   59.4408
+  ],
+  [
+   60.0918,
+   62.2037
+  ],
+  [
+   62.8699,
+   63.3493
+  ],
+  [
+   63.612,
+   65.0006
+  ],
+  [
+   65.2918,
+   66.6036
+  ],
+  [
+   67.1187,
+   70.0686
+  ],
+  [
+   70.4383,
+   71.6034
+  ],
+  [
+   71.9276,
+   72.0587
+  ],
+  [
+   72.2753,
+   73.9424
+  ],
+  [
+   74.6089,
+   77.4696
+  ],
+  [
+   77.8571,
+   79.24
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Siang itu,",
+   "s": 0.0,
+   "e": 0.607
+  },
+  {
+   "text": "lima siswa mendapat tugas dari guru untuk mengamati antrean kantin sekolah.",
+   "s": 0.98,
+   "e": 5.005
+  },
+  {
+   "text": "Mereka langsung membagi tugas.",
+   "s": 5.476,
+   "e": 6.931
+  },
+  {
+   "text": "Raka menghitung jumlah siswa,",
+   "s": 7.334,
+   "e": 9.107
+  },
+  {
+   "text": "Dimas mencatat waktu,",
+   "s": 9.432,
+   "e": 10.842
+  },
+  {
+   "text": "sementara tiga temannya mengamati antrean.",
+   "s": 11.189,
+   "e": 13.322
+  },
+  {
+   "text": "Awalnya serius.",
+   "s": 13.927,
+   "e": 14.724
+  },
+  {
+   "text": "Tapi begitu melihat penjual gorengan,",
+   "s": 15.216,
+   "e": 17.037
+  },
+  {
+   "text": "Dimas langsung tergoda.",
+   "s": 17.363,
+   "e": 18.748
+  },
+  {
+   "text": "\"Rak,",
+   "s": 19.252,
+   "e": 19.665
+  },
+  {
+   "text": "beliin gorengan dong!\"",
+   "s": 20.347,
+   "e": 21.725
+  },
+  {
+   "text": "Raka menolak karena sedang menghitung.",
+   "s": 22.405,
+   "e": 24.237
+  },
+  {
+   "text": "Namun, Dimas malah menyelinap melewati antrean.",
+   "s": 24.749,
+   "e": 27.277
+  },
+  {
+   "text": "Melihat itu,",
+   "s": 27.931,
+   "e": 28.649
+  },
+  {
+   "text": "teman-temannya ikut menitip makanan.",
+   "s": 28.989,
+   "e": 30.886
+  },
+  {
+   "text": "Satu minta es teh,",
+   "s": 31.378,
+   "e": 32.722
+  },
+  {
+   "text": "satu minta bakso, dan satu lagi minta mi ayam!",
+   "s": 32.964,
+   "e": 36.321
+  },
+  {
+   "text": "Akhirnya, mereka bolak-balik memotong antrean.",
+   "s": 36.879,
+   "e": 39.022
+  },
+  {
+   "text": "Siswa lain mulai kesal.",
+   "s": 39.63,
+   "e": 40.804
+  },
+  {
+   "text": "Bahkan seorang siswa sampai menunjuk mereka sambil berteriak,",
+   "s": 41.273,
+   "e": 44.064
+  },
+  {
+   "text": "\"WOI!",
+   "s": 44.694,
+   "e": 44.87
+  },
+  {
+   "text": "Kalau mau beli,",
+   "s": 45.413,
+   "e": 46.088
+  },
+  {
+   "text": "antre yang benar!\"",
+   "s": 46.265,
+   "e": 46.951
+  },
+  {
+   "text": "Keesokan harinya,",
+   "s": 47.71,
+   "e": 48.566
+  },
+  {
+   "text": "mereka mempresentasikan hasil pengamatan di kelas.",
+   "s": 48.752,
+   "e": 51.207
+  },
+  {
+   "text": "Dimas berkata,",
+   "s": 51.713,
+   "e": 52.445
+  },
+  {
+   "text": "\"Penyebab antrean panjang adalah siswa yang suka menyerobot!\"",
+   "s": 53.056,
+   "e": 56.433
+  },
+  {
+   "text": "Bu Guru bertanya,",
+   "s": 57.228,
+   "e": 57.944
+  },
+  {
+   "text": "\"Kalian punya bukti?\"",
+   "s": 58.691,
+   "e": 59.441
+  },
+  {
+   "text": "Dimas pun menunjukkan foto hasil pengamatan.",
+   "s": 60.092,
+   "e": 62.204
+  },
+  {
+   "text": "Tapi begitu foto muncul di layar,",
+   "s": 62.87,
+   "e": 65.001
+  },
+  {
+   "text": "seluruh kelas tertawa.",
+   "s": 65.292,
+   "e": 66.604
+  },
+  {
+   "text": "Karena lima orang yang sedang menyerobot antrean di foto itu...",
+   "s": 67.119,
+   "e": 70.069
+  },
+  {
+   "text": "ternyata mereka sendiri!",
+   "s": 70.438,
+   "e": 71.603
+  },
+  {
+   "text": "Bu Guru menggeleng sambil berkata,",
+   "s": 71.928,
+   "e": 73.942
+  },
+  {
+   "text": "\"Sepertinya kalian bukan cuma mengamati masalah.",
+   "s": 74.609,
+   "e": 77.47
+  },
+  {
+   "text": "Kalian juga mempraktikkannya!\"",
+   "s": 77.857,
+   "e": 79.24
+  }
+ ]
+}
